@@ -1,0 +1,31 @@
+{
+  "extends": ["stylelint-config-standard"],
+  "rules": {
+    "alpha-value-notation": "number",
+    "block-no-empty": true,
+    "color-function-notation": "legacy",
+    "color-hex-length": "long",
+    "color-named": "never",
+    "declaration-block-no-duplicate-properties": true,
+    "declaration-block-no-shorthand-property-overrides": true,
+    "font-family-name-quotes": "always-unless-keyword",
+    "font-family-no-missing-generic-family-keyword": true,
+    "media-feature-range-notation": "prefix",
+    "no-descending-specificity": null,
+    "property-no-vendor-prefix": true,
+    "selector-class-pattern": "^[a-z][a-zA-Z0-9]*(-[a-zA-Z0-9]+|__[a-z][a-zA-Z0-9]*(-[a-zA-Z0-9]+)*|--[a-z][a-zA-Z0-9]*(-[a-zA-Z0-9]+)*)*$",
+    "selector-id-pattern": "^#[a-z][a-zA-Z0-9]*(-[a-zA-Z0-9]+)*$",
+    "selector-pseudo-class-no-unknown": true,
+    "selector-pseudo-element-no-unknown": true,
+    "selector-type-no-unknown": [
+      true,
+      {
+        "ignore": ["custom-elements"]
+      }
+    ],
+    "shorthand-property-no-redundant-values": true,
+    "string-no-newline": true,
+    "unit-no-unknown": true,
+    "value-no-vendor-prefix": true
+  }
+}

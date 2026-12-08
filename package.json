@@ -1,0 +1,18 @@
+{
+  "name": "school52-site",
+  "version": "1.0.0",
+  "description": "School 52 website",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "lint:css": "stylelint \"**/*.css\"",
+    "lint:html": "htmlhint \"**/*.html\""
+  },
+  "devDependencies": {
+    "htmlhint": "^1.9.2",
+    "stylelint": "^18.1.0",
+    "stylelint-config-standard": "^41.1.0"
+  }
+}
